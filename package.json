@@ -1,0 +1,9 @@
+{
+  "name": "alice-to-5k",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 15-week plan from no running to 5 km: three runs and an easy bike ride a week, with a log that repeats a week if you need it.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
